@@ -1,0 +1,21 @@
+Chapter 1: Introduction
+
+BMI Health Analytics Dashboard is developed to calculate Body Mass Index and provide health insights through data visualization.
+
+Chapter 2: Objectives
+Calculate BMI
+Categorize health conditions
+Analyze user health data
+Visualize health trends
+Chapter 3: Technologies Used
+Python
+Pandas
+Streamlit
+Plotly
+Chapter 4: Results
+Interactive Dashboard
+Health Analytics
+BMI Classification
+Chapter 5: Conclusion
+
+The project successfully analyzes BMI data and presents health insights through a user-friendly dashboard.
